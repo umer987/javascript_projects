@@ -8,7 +8,7 @@ class QuizGame:
     def __init__(self):
 
 ///unar oprat
-// let weigh =8
+// let weigh =
 // let hinmet =1.89
 // let result = weight * (hime+hinmet)
 // console.log()
