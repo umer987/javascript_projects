@@ -7,7 +7,7 @@
 class QuizGame:
     def __init__(self):
 
-//
+/
 // let weigh =
 // let hinmet =1.89
 // let result = weight * (hime+hinmet)
