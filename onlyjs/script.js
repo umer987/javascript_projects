@@ -9,7 +9,7 @@ class QuizGame:
 
 
 
-// let hinmet =1.8990
+// let hinmet =1.899
 // let result = weight ** (hime+hinmet)
 // console.log()
 
