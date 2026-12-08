@@ -11,7 +11,7 @@ hhh
 
 // let hinmet =1.555
 // let result = weight * (hime+hinmet)
-// console.log()..
+// console.log()
 
 
 // const inquirer = require("inquirer");
