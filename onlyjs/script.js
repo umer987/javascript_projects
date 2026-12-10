@@ -17,7 +17,7 @@ class QuizGame:
 // const inquirer = require("inquirer")
 // console.log("::::::::ADDITION CALCULATOR:::::::::")
 // const input1 = await inquirer.prompt({
-//         name: "num1",
+//         name: "num1"
 //         type:  "number"
 //         message: "please enter number"
 // })
