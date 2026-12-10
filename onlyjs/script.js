@@ -23,7 +23,7 @@ class QuizGame:
 // });
 
 // const input2 = await inquirer.prompt({
-//     name: "num2",
+//     name: "num2"
 //     type:  "number",
 //     message: "please enter number",
 // });
