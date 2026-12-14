@@ -20,7 +20,7 @@ const input1 = await inquirer.prompt({
         name: "num1"
          type:  "number"
          message: "please enter number"
-// })
+ })
 const input2 = await inquirer.prompt({
 //     name: "num2"
    type:  "number"
