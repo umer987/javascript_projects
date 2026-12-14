@@ -27,7 +27,7 @@ const input2 = await inquirer.prompt({
 //     message: "please enter number"
 // });
 // let result = input1.num1 + input2.num2;
-// console.log(result)
+console.log(result)
 
 
 
