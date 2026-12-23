@@ -15,7 +15,7 @@ console.log()
 
 
 const inquirer = require("inquirer")
- console.log("ADDITION CALCULATO")
+ console.log("ADDITION CALCULATOR")
 const input1 = await inquirer.prompt({
         name: "num1"
          type:  "number"
