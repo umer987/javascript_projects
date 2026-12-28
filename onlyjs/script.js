@@ -10,7 +10,7 @@ class QuizGame:
 
 
  let hinmet =1.555
-let result = weight * (hime+hinm)
+let result = weight * (hime+hin)
 console.log()
 
 
