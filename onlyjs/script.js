@@ -14,7 +14,7 @@ let result = weight * (hime+i)
 console.log()
 
 
-const inquirer = require("inquirer")
+const inquirer = require(inquirer")
  console.log("ADDITIO ")
 const input1 = await inquirer.prompt({
         name: "num1
